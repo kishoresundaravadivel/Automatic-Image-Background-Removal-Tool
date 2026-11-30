@@ -63,6 +63,16 @@ When prompted, enter the path to your input image and the output PNG file name. 
 
 The processed image is saved as a PNG with a transparent background.
 
+## Application Screenshots
+
+### Screenshot 1
+
+![Application screenshot 1](Screenshot%202026-11-30%20182416.png)
+
+### Screenshot 2
+
+![Application screenshot 2](Screenshot%202026-11-30%20183019.png)
+
 ## Project Scope
 
 This project focuses on **background removal only**. It does not generate new images.
